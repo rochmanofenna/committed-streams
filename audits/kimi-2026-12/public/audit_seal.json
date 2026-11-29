@@ -1,0 +1,53 @@
+{
+  "version": "stc-audit/1",
+  "type": "audit_seal",
+  "audit_id": "kimi-k3.1-pro-vendor-audit-2026-12",
+  "testset_commit_hash": "96bb00872530b5df25cd88deeea6943e92d2f35889899925f25ab49a11f85fab",
+  "testset_root": "9678181f9ae662e03f0f65e26702c17b2f3b65cb2386ba6c9b54b38465cd89d9",
+  "audit_root": "86ce49bcf4b6b00ffdfe5cc07cf919805af77e96b301688f2a127a41f11aa202",
+  "n_entries": 807,
+  "entries_per_provider": {
+    "baseline": 101,
+    "A": 100,
+    "B": 100,
+    "C": 102,
+    "D": 101,
+    "E": 100,
+    "F": 103,
+    "G": 100
+  },
+  "status_counts": {
+    "baseline": {
+      "complete": 100,
+      "http_error": 1
+    },
+    "A": {
+      "complete": 100
+    },
+    "B": {
+      "complete": 100
+    },
+    "C": {
+      "complete": 100,
+      "http_error": 2
+    },
+    "D": {
+      "complete": 100,
+      "http_error": 1
+    },
+    "E": {
+      "complete": 100
+    },
+    "F": {
+      "complete": 100,
+      "http_error": 3
+    },
+    "G": {
+      "complete": 100
+    }
+  },
+  "missing_calls": 0,
+  "sealed_at": "2026-11-29T15:43:56Z",
+  "public_key": "648e7fd35a4ff0f4e5649ebd27398d01b51e241876674b10faf931930831c90a",
+  "signature": "126f4ec01c898c424632a888decb91427a9dd4acfd425609e19b461db837bc29be6805bdd6ed89f8d3e2bf6b370d80dcd8a243bce12a239b1bf1ba2f9a9d2704"
+}

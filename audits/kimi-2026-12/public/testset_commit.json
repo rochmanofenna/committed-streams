@@ -1,0 +1,41 @@
+{
+  "version": "stc-audit/1",
+  "type": "testset_commit",
+  "audit_id": "kimi-k3.1-pro-vendor-audit-2026-12",
+  "n_items": 100,
+  "categories": {
+    "tool_call": 25,
+    "math": 35,
+    "long_context": 20,
+    "long_output": 20
+  },
+  "testset_root": "9678181f9ae662e03f0f65e26702c17b2f3b65cb2386ba6c9b54b38465cd89d9",
+  "grader_code_sha256": "fefc9ae4585212b23d2d92c6aadd7c34f1a5180b0db00e15f06865a5a689ec8c",
+  "stc_version": "0.3.0",
+  "config": {
+    "audit_id": "kimi-k3.1-pro-vendor-audit-2026-12",
+    "samples": 1,
+    "params": {},
+    "max_attempts": 6,
+    "timeout_s": 900,
+    "requests_per_minute": {
+      "OPENROUTER_API_KEY": 18,
+      "MOONSHOT_API_KEY": 3
+    }
+  },
+  "provider_labels": [
+    "baseline",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "baseline_label": "baseline",
+  "providers_commitment": "4506fd3b74f3b14997839a7a1ec8cd3da6f0e5469194d14c2f85817b14de0635",
+  "created_at": "2026-11-29T14:42:25Z",
+  "public_key": "648e7fd35a4ff0f4e5649ebd27398d01b51e241876674b10faf931930831c90a",
+  "signature": "4519208fda3daa4fbbf046c5d78a7a3fc68654f00a81109433579b5bcc9e35e7237b8d3b592baef8bc0d96c1891b43126d95e4a459e7f9afcb08ef8495cbbb0d"
+}
