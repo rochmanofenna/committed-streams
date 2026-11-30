@@ -7,6 +7,7 @@ name = "committed-streams"
 version = "0.3.0"
 description = "Committed LLM token streams: signed, span-openable receipts for every streamed response"
 readme = "README.md"
+license = {text = "Apache-2.0"}
 requires-python = ">=3.10"
 dependencies = [
     "fastapi>=0.110",
