@@ -1,4 +1,6 @@
-# committed-streams
+# Birdwatch
+
+[birdwatchai.vercel.app](https://birdwatchai.vercel.app) · This repository holds Birdwatch's engine and its command-line tool, `stc`.
 
 **Signed, selectively-openable receipts for every LLM call, and linked receipts for whole agent runs.**
 
