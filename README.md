@@ -178,3 +178,7 @@ stc/hssa_sketch.py    reference HSSA sketches (forgery regression test)
 4. GPU TEE attestation → provable model identity
 5. Token-level leaves (vLLM token IDs) → verifiable billing
 6. Per-tenant auth; compact multi-leaf proofs; a static verifier web page
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE). Copyright 2026 Ryan Rochmanofenna.
