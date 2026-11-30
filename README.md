@@ -141,21 +141,15 @@ Differences are measurements, not proof of substitution.
 
 **Proves:** the key holder committed to exactly these leaves (kind, position, content) for this call, labeled with this model/usage, as step *k* of this run. Edits, insertions, deletions, reordering, relabeling (kind, model, section), truncation, and run splicing/reordering are all detected. See `tests/`.
 
-**Doesn't prove (yet):**
+**Doesn't prove these yet, but notes clearly laid out for next additions:**
 - **That the model label is true / the operator didn't lie before signing.** Needs the proxy + inference inside a GPU TEE with attestation in the receipt.
 - **That a tool result is what the external system actually returned.** It proves what the agent *told the model*. Truth needs the tool provider's signature or a TLS-based proof (zkTLS/TLSNotary). That's the main open problem for agent use.
 - **That nothing was withheld after step k.** A prefix of a run verifies. A public transparency log of receipt hashes closes this.
 - **Token-level billing.** Leaves are deltas, not token IDs (audits compare billed tokens per character against the baseline instead).
-- **Wall-clock honesty.** `t_ms` and `t0_unix_ms` are what the signer's clock said. For audits, the published log entries (Rekor / OpenTimestamps) are what anchor T0 and T2 in time.
-- **Multi-tenant isolation.** Anyone with the proxy key can open any stream or append to any run ID. Fine for one operator; per-tenant auth is roadmap.
+- **Wall-clocks** `t_ms` and `t0_unix_ms` are what the signer's clock said. For audits, the published log entries (Rekor / OpenTimestamps) are what anchor T0 and T2 in time.
+- **Multi-tenant isolation.** Anyone with the proxy key can open any stream or append to any run ID.
 - `stc_key.pem` is the whole trust anchor (unencrypted on disk), and `stc.db` holds plaintext transcripts + seeds. Protect both.
 
-## Relation to HSSA-STC
-
-The streaming trace commitment from the HSSA-STC notes, with three changes:
-1. **Merkle tree instead of a hash chain**: O(log n) openings with the same one-pass, small-state streaming.
-2. **Salted (and now typed) leaves**: selective opening needs hiding; the original scheme is non-hiding.
-3. **No public sketches**: with challenges from `H("bef-init" ‖ ctx)` the committer knows `r` in advance and can forge sketch collisions, so binding comes from the hash anyway, and sketches leak linear combinations of hidden content. `stc/hssa_sketch.py` + `tests/test_sketch_forgery.py` demonstrate the forgery and show the tree catches it.
 
 ## Layout
 
